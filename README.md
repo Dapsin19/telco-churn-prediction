@@ -1,11 +1,5 @@
 # Customer Churn Prediction System
 
-## Live Demo
-
-🔗 **Streamlit Application:** [Add Your Streamlit Link Here]
-
----
-
 ## Project Overview
 
 Customer churn is one of the most important business challenges faced by subscription-based companies. Acquiring new customers is often more expensive than retaining existing ones, making churn prediction critical for business growth.
